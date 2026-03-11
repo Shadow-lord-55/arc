@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Arc Readers rare items</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    margin:0;
+}
+
+nav{
+    background:#333;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00ff88;
+}
+
+.gallery img{
+    width:300px;
+    margin:15px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #00ff88;
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-content{
+    background:#1f1f1f;
+    padding:25px;
+    border-radius:15px;
+    width:80%;
+    max-width:600px;
+}
+
+.popup img{
+    width:100%;
+    border-radius:10px;
+}
+
+.close{
+    color:red;
+    font-size:25px;
+    cursor:pointer;
+    float:right;
+}
+
+footer{
+    background:#1f1f1f;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index55.1.html">Home</a>
+    <a href="about55.1.html">About</a>
+    <a href="image55.1.html">Gallery</a>
+    <a href="contact55.1.html">Contact</a>
+</nav>
+
+<h1>Training Gallery</h1>
+
+<div class="gallery">
+
+<img src="tempest.jpg"
+onclick="showItem(
+'Tempest Blueprint',
+'tempest.jpg',
+'Found in high-risk ARC zones. Search military bunkers and defeat advanced ARC machines. Blueprint drops increase during difficult raids.'
+)">
+
+<img src="ap.jpg"
+onclick="showItem(
+'Aphelion Rifle',
+'ap.jpg',
+'Obtained from elite ARC enemies and weapon crates in abandoned facilities. Higher-tier missions increase drop chance.'
+)">
+
+<img src="download.jpg"
+onclick="showItem(
+'Equalizer',
+'download.jpg',
+'Crafted using rare ARC cores collected from industrial zones and faction contracts.'
+)">
+
+<img src="download (1).jpg"
+onclick="showItem(
+'Jupiter',
+'jupiter.webp',
+'Rewarded from late-game raids and special world events. Team extraction missions give best rewards.'
+)">
+
+</div>
+
+<!-- POPUP WINDOW -->
+<div id="popup" class="popup">
+
+<div class="popup-content">
+
+<span class="close" onclick="closePopup()">✖</span>
+
+<h2 id="itemTitle"></h2>
+
+<img id="itemImage">
+
+<p id="itemInfo"></p>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Arc Readers Game</p>
+</footer>
+
+<script>
+
+function showItem(title,image,info){
+    document.getElementById("popup").style.display="flex";
+    document.getElementById("itemTitle").innerText=title;
+    document.getElementById("itemImage").src=image;
+    document.getElementById("itemInfo").innerText=info;
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
